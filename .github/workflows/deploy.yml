@@ -33,4 +33,4 @@ jobs:
             echo "::error::RAILWAY_TOKEN absent dans les secrets GitHub -> impossible de deployer."
             exit 1
           fi
-          railway up --service 8d5bdf9e-23f4-4e62-9d72-f3b2136c383f --detach
+          railway up --service bca11d37-a471-46fb-a592-6e50f894387e --detach

@@ -1,3 +1,10 @@
+# ATTENTION, LIMITE A CONNAITRE AVANT DE CHANGER LE MODE DE DEPLOIEMENT.
+# Ce fichier n'est lu que par "railway up", le televersement en ligne de commande.
+# Un service Railway branche directement sur le depot GitHub NE LE LIT PAS : il
+# publie tout le depot, brouillons compris. Verifie le 14/12/2026 sur un service
+# de test, qui servait les trois pages ci-dessous en 200 ainsi que scripts/.
+# Le deploiement doit donc passer par GitHub Actions, qui appelle "railway up".
+
 # Fichiers internes NON destines au web (restent dans git : GitHub Actions en a besoin).
 # railway up respecte ce fichier comme .gitignore -> ces chemins ne sont pas servis par Caddy.
 
